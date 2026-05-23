@@ -1,0 +1,6 @@
+# Exact blocked email addresses
+# Copy this file to data/email-address-blacklist.txt
+# Add one email per line.
+
+blocked@example.com
+baduser@example.com

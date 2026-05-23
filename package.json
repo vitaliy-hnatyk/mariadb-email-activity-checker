@@ -1,19 +1,15 @@
 {
   "name": "mariadb-email-activity-checker",
-  "version": "1.0.0",
-  "description": "Check emails from a MariaDB users table and update is_active based on email format and MX records.",
+  "version": "1.2.0",
+  "description": "Check emails from a MariaDB users table and update is_active based on email format, MX records, created_at filters, and blacklist rules.",
   "main": "src/check-emails.js",
   "scripts": {
     "start": "node src/check-emails.js",
-    "dry-run": "DRY_RUN=true node src/check-emails.js"
+    "dry-run": "DRY_RUN=true node src/check-emails.js",
+    "download:blacklist": "node src/download-blacklist.js",
+    "check:today": "node src/check-emails.js --created-at-from=$(date +%F) --created-at-period-days=1"
   },
-  "keywords": [
-    "mariadb",
-    "email",
-    "mx",
-    "dns",
-    "nodejs"
-  ],
+  "keywords": ["mariadb", "email", "mx", "dns", "blacklist", "disposable-email", "nodejs"],
   "author": "",
   "license": "MIT",
   "dependencies": {

@@ -1,0 +1,8 @@
+# Disposable/temporary email domains
+# Copy this file to data/email-domain-blacklist.txt
+# Or run: npm run download:blacklist
+
+mailinator.com
+tempmail.com
+10minutemail.com
+guerrillamail.com
