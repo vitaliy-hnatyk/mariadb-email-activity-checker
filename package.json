@@ -1,0 +1,23 @@
+{
+  "name": "mariadb-email-activity-checker",
+  "version": "1.0.0",
+  "description": "Check emails from a MariaDB users table and update is_active based on email format and MX records.",
+  "main": "src/check-emails.js",
+  "scripts": {
+    "start": "node src/check-emails.js",
+    "dry-run": "DRY_RUN=true node src/check-emails.js"
+  },
+  "keywords": [
+    "mariadb",
+    "email",
+    "mx",
+    "dns",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mariadb": "^3.4.0"
+  }
+}
